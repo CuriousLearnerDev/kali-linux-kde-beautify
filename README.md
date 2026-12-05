@@ -27,7 +27,7 @@
 > 系统压缩包大小：6.00 GB
 > 建议至少13G的U盘/硬盘
 > 
-> 
+> 链接：https://pan.quark.cn/s/900f53bb9ebf 提取码：Cjjf
 
 ## 🧰 完整版 kali linux 2025.3
 

@@ -11,6 +11,8 @@
 >
 > 📅 **发布日期**：2026 年
 
+我的物理机演示效果
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117734901816581&bvid=BV1VcCNzFEbw&cid=44205802576&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 🧰 完整版 kali linux 2026.3
 

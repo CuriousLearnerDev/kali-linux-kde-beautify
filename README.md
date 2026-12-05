@@ -14,7 +14,7 @@
 
 ## 我的物理机演示效果
 
-[![物理机演示效果](https://img.youtube.com/vi/视频ID/0.jpg)](https://www.bilibili.com/video/BV1VcCNzFEbw/)
+[![物理机演示效果]([https://img.youtube.com/vi/视频ID/0.jpg](https://zssnp-1301606049.cos.ap-nanjing.myqcloud.com/img/2026-12-02_10-41.png))](https://www.bilibili.com/video/BV1VcCNzFEbw/)
 
 ## 🧰 完整版 kali linux 2026.3
 

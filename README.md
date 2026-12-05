@@ -10,9 +10,11 @@
 > 👤 **默认用户**：zss / 密码：ss
 >
 > 📅 **发布日期**：2026 年
+>
 
-我的物理机演示效果
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117734901816581&bvid=BV1VcCNzFEbw&cid=44205802576&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+## 我的物理机演示效果
+
+[![物理机演示效果](https://img.youtube.com/vi/视频ID/0.jpg)](https://www.bilibili.com/video/BV1VcCNzFEbw/)
 
 ## 🧰 完整版 kali linux 2026.3
 

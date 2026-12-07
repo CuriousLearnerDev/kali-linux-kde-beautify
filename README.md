@@ -26,7 +26,7 @@
 > 系统压缩包大小：8.0G
 > 解出来：24.00GB 左右
 >
-> 链接：https://pan.quark.cn/s/9ad08f7df0d1 提取码：3qcM
+> 链接：https://pan.quark.cn/s/ce1629dd0004 提取码：Uqtp
 
 ## 💿 镜像ISO版
 > 系统压缩包大小：6.00 GB

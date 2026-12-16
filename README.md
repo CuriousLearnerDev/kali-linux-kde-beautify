@@ -28,7 +28,7 @@
 > 系统压缩包大小：8.0G
 > 解出来：24.00GB 左右
 >
-> 链接：https://pan.quark.cn/s/568a5cd573b5 提取码：hFqA
+> 链接：https://pan.quark.cn/s/ffe2321baf67 提取码：1z6V
 
 
 ## 💿 镜像ISO版  kali linux 2026.3
